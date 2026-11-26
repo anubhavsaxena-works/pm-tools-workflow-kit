@@ -1,0 +1,13 @@
+Summary,Issue Type,Priority,Epic Name,Story Points,Sprint,Description
+Set up vendor shortlist template,Story,High,Vendor Onboarding,3,Sprint 1,Sample data (fictional).
+Define vendor scoring criteria,Story,High,Vendor Onboarding,2,Sprint 1,Sample data (fictional).
+Collect three quotes per vendor,Task,Medium,Vendor Onboarding,3,Sprint 1,Sample data (fictional).
+Approval routing by spend limit,Story,High,Budget Control,5,Sprint 2,Sample data (fictional).
+Monthly expense reconciliation checklist,Task,Medium,Budget Control,2,Sprint 2,Sample data (fictional).
+Budget vs actual dashboard,Story,High,Budget Control,5,Sprint 2,Sample data (fictional).
+Event run-of-show template,Story,Medium,Events,3,Sprint 3,Sample data (fictional).
+Venue and catering comparison,Task,Medium,Events,3,Sprint 3,Sample data (fictional).
+Attendee logistics tracker,Task,Low,Events,2,Sprint 3,Sample data (fictional).
+Post-event retrospective,Task,Low,Events,1,Sprint 3,Sample data (fictional).
+Fix duplicate vendor entries,Bug,High,Vendor Onboarding,1,Sprint 2,Sample data (fictional).
+Weekly status report automation,Story,Medium,Reporting,5,Sprint 4,Sample data (fictional).
